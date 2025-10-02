@@ -1,0 +1,76 @@
+{
+  "lastUpdated": "2025-10-02T12:00:00Z",
+  "index": {
+    "name": "NIFTY 50",
+    "level": 24350.25,
+    "chgPct": 0.45,
+    "adv": 30,
+    "dec": 18,
+    "unch": 2,
+    "vix": 14.2
+  },
+  "gainers": [
+    {
+      "ticker": "INFY",
+      "chgPct": 2.3
+    },
+    {
+      "ticker": "TCS",
+      "chgPct": 1.9
+    },
+    {
+      "ticker": "RELIANCE",
+      "chgPct": 1.2
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "HDFCBANK",
+      "chgPct": -1.1
+    },
+    {
+      "ticker": "SBIN",
+      "chgPct": -0.8
+    }
+  ],
+  "contributors": [
+    {
+      "ticker": "RELIANCE",
+      "points": 12.5,
+      "chgPct": 1.2
+    },
+    {
+      "ticker": "HDFCBANK",
+      "points": -8.1,
+      "chgPct": -1.1
+    }
+  ],
+  "tickers": [
+    "RELIANCE",
+    "TCS",
+    "INFY",
+    "HDFCBANK",
+    "ICICIBANK",
+    "SBIN"
+  ],
+  "data": {
+    "RELIANCE": {
+      "price": 2845.2,
+      "chgPct": 0.86,
+      "rsi": 54,
+      "dma50Diff": 2.1
+    },
+    "TCS": {
+      "price": 4178.9,
+      "chgPct": -0.42,
+      "rsi": 48,
+      "dma50Diff": -0.3
+    },
+    "INFY": {
+      "price": 1699.2,
+      "chgPct": 1.12,
+      "rsi": 61,
+      "dma50Diff": 3.5
+    }
+  }
+}
